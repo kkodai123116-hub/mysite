@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大阪狭山市の魅力</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: linear-gradient(#e0f7fa, #fce4ec);
+}
+
+/* ヘッダー */
+header {
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+header img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5em;
+}
+
+header p {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* セクション */
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: #00897b;
+}
+
+/* カード */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #fce4ec;
+    cursor: pointer;
+}
+
+/* ボタン */
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4db6ac;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #00897b;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    background: #004d40;
+    color: white;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="sakura.png" alt="桜">
+    <h1>大阪狭山市の魅力</h1>
+    <p>自然と暮らしが調和する街</p>
+</header>
+
+<section>
+    <h2>🌿 自然が豊か</h2>
+    <p>狭山池と桜が織りなす美しい景色。春は特におすすめです。</p>
+</section>
+
+<section>
+    <h2>🏙️ 住みやすい環境</h2>
+    <p>都市へのアクセスが良く、静かな暮らしができます。</p>
+</section>
+
+<section>
+    <h2>✨ おすすめポイント</h2>
+
+    <div class="cards">
+
+        <div class="card" onclick="showInfo('公園情報')">
+            <h3>狭山池公園</h3>
+            <p>桜の名所で散歩に最適</p>
+        </div>
+
+        <div class="card" onclick="showInfo('歴史情報')">
+            <h3>歴史</h3>
+            <p>日本最古クラスのため池</p>
+        </div>
+
+        <div class="card" onclick="showInfo('行政支援')">
+            <h3>行政支援</h3>
+            <p>子育て・生活サポート充実</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>📩 詳しく知る</h2>
+    <a class="button" href="https://www.city.osakasayama.osaka.jp/" target="_blank">
+        公式サイトを見る
+    </a>
+</section>
+
+<footer>
+    <p>© 大阪狭山市紹介ページ</p>
+</footer>
+
+<script>
+function showInfo(type) {
+    if (type === "行政支援") {
+        alert("子育て支援・医療補助・住まい支援などがあります！");
+    } else if (type === "歴史情報") {
+        alert("狭山池は1400年以上の歴史があります！");
+    } else {
+        alert("自然豊かで散歩に最適です！");
+    }
+}
+</script>
+
+</body>
+</html>
