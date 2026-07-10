@@ -1,0 +1,100 @@
+<style>
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: linear-gradient(#e0f7fa, #fce4ec);
+}
+
+/* ヘッダー */
+header {
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+header img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5em;
+}
+
+header p {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* セクション */
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: #00897b;
+}
+
+/* カード */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #fce4ec;
+    cursor: pointer;
+}
+
+/* ボタン */
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4db6ac;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #00897b;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    background: #004d40;
+    color: white;
+    padding: 20px;
+}
+</style>
+.button {
+    background: #4db6ac;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #00897b;
+}
